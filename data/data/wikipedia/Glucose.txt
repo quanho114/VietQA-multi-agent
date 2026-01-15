@@ -1,0 +1,1810 @@
+# Glucose
+
+Glucose còn gọi là đường glucô, đường glu là một loại monosaccharide với công thức phân tử C6H12O6  và  phổ biến nhất. Glucose chủ yếu được tạo ra bởi thực vật và hầu hết các loại tảo trong quá trình quang hợp từ nước và CO2, sử dụng năng lượng từ ánh sáng mặt trời. Ở đó, nó được sử dụng để tạo ra cellulose trong thành tế bào và tinh bột. Trong chuyển hóa năng lượng, glucose là nguồn nguyên liệu quan trọng nhất trong tất cả các sinh vật để tạo ra năng lượng trong quá trình hô hấp tế bào. Trong thực vật nó được lưu trữ chủ yếu ở dạng cellulose và tinh bột (hỗn hợp gồm thành phần chính là amilose mạch đơn và amylopectin ở dạng mạch phân nhánh), còn ở động vật  nó được lưu trữ trong glycogen. Dạng glucose xuất hiện trong tự nhiên là D-glucose, trong khi đó L-glucose được sản xuất tổng hợp với số lượng tương đối nhỏ và có tầm quan trọng thấp hơn.
+Dung dịch Glucose 5% là dung dịch đường tiêm tĩnh mạch, nằm trong Danh sách các loại thuốc thiết yếu của Tổ chức Y tế Thế giới (WHO) và là loại thuốc quan trọng nhất cần thiết trong hệ thống y tế cơ bản. Tên glucose bắt nguồn từ tiếng Pháp từ tiếng Hy Lạp ('glukos'), có nghĩa là "ngọt" từ rượu chưa lên men, giai đoạn đầu tiên trong quá trình sản xuất rượu vang. Hậu tố " -ose " là một phân loại hóa học, biểu thị nó là một loại đường. Ngoài ra nó còn phân cực
+
+Lịch sử
+Glucose lần đầu tiên được phân lập từ nho khô vào năm 1747 bởi nhà hóa học người Đức Andreas Marggraf. Glucose được phát hiện trong nho bởi Johann Tobias Lowitz vào năm 1792 và được công nhận là khác với đường mía (saccarozo). Glucose là thuật ngữ được đặt ra bởi Jean Baptiste Dumas vào năm 1838, đã chiếm ưu thế trong các tài liệu hóa học. Friedrich August Kekulé đã đề xuất thuật ngữ dextrose (từ Latin:  dexter = bên phải), bởi vì trong dung dịch D-glucose của nước, mặt phẳng của ánh sáng phân cực tuyến tính được quay sang phải, còn  L-glucose chuyển ánh sáng phân cực tuyến tính sang trái.
+
+Glucose là một trong những nhu cầu cầu thiết yếu của nhiều sinh vật, nên sự hiểu biết chính xác về công thức phân tử và cấu trúc hóa học của nó đã góp phần rất lớn vào sự tiến bộ chung trong hóa học hữu cơ. Sự hiểu biết này phần lớn là nhờ vào kết quả các nghiên cứu của Emil Fischer, một nhà hóa học người Đức đã nhận được giải thưởng Nobel về hóa học năm 1902 cho những phát hiện của ông. Từ năm 1891 đến 1894, Fischer đã thiết lập cấu hình hóa học lập thể của tất cả các loại đường đã biết và dự đoán chính xác các đồng phân có thể có của chúng, áp dụng lý thuyết về các nguyên tử carbon không đối xứng của van 't Hoff.
+Nhờ vào phát hiện ra sự chuyển hóa glucose, Otto Meyerhof đã nhận được giải thưởng Nobel về sinh lý học hoặc y học năm 1922. Hans von Euler-Chelpin đã được trao giải thưởng Nobel về hóa học cùng với Arthur Harden năm 1929 do "Nghiên cứu về quá trình lên men của họ đường và các enzyme  trong quá trình này ". Năm 1947, Bernardo Houssay (phát hiện ra vai trò của tuyến yên trong quá trình chuyển hóa glucose và carbohydrate) cũng như Carl và Gerty Cori (phát hiện ra sự chuyển đổi glycogen từ glucose) đã nhận được giải thưởng Nobel về sinh lý học hoặc y học. Năm 1970, Luis Leloir đã được trao giải thưởng Nobel về hóa học nhờ khám phá về các nucleotite đường và vai trò của chúng trong tổng hợp các cacbonhidrat.
+
+Tính chất vật lý và trạng thái tự nhiên
+Tính chất vật lý
+Glucose là chất kết tinh không màu, vị ngọt nhưng không ngọt bằng đường mía, dễ tan trong nước, nóng chảy ở 146 °C (dạng α của vòng pyranose) và 150 °C (dạng β của vòng pyranose).
+
+Trạng thái tự nhiên
+Glucose có trong hầu hết các bộ phận của cây như hoa, lá, rễ,...và nhất là trong quả chín. Đặc biệt có nhiều trong quả nho chín (khoảng 18.33%) nên cũng có thể gọi là đường nho. Trong mật ong có nhiều glucose (khoảng 30%). Glucose cũng có trong cơ thể người và động vật. Trong máu người có một lượng nhỏ glucose với nồng độ hầu như không đổi khoảng 0,1%.
+
+Cấu trúc phân tử
+Glucose có công thức phân tử là C6H12O6, tồn tại ở cả hai dạng: mạch hở và mạch vòng.
+
+Dạng mạch hở
+Các dữ kiện thực nghiệm
+Khử hoàn toàn glucose thì thu được hexan. Vậy 6 nguyên tử Carbon của phân tử glucose tạo thành mạch hở không phân nhánh.
+Glucose có phản ứng tráng bạc, khi tác dụng với nước brom tạo thành acid gluconic, chứng tỏ trong phân tử có nhóm CH=O
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          CHO
+          +
+          2
+          
+          
+            [
+            Ag
+            
+              
+                (
+                
+                  NH
+                  
+                    3
+                  
+                  
+                    
+                  
+                
+                )
+              
+              
+                2
+              
+              
+                
+              
+            
+            ]
+          
+          
+            NO
+            
+              3
+            
+            
+              
+            
+          
+          ⟶
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            COONH
+            
+              4
+            
+            
+              
+            
+          
+          +
+          2
+          
+          Ag
+          +
+          
+            NH
+            
+              3
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            NH
+            
+              4
+            
+            
+              
+            
+          
+          
+            NO
+            
+              3
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {HOCH2(CHOH)4CHO + 2[Ag(NH3)2]NO3 -> HOCH2(CHOH)4COONH4 + 2Ag + NH3 + 2NH4NO3}}}
+  
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          CHO
+          +
+          
+            Br
+            
+              2
+            
+            
+              
+            
+          
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+          ⟶
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          COOH
+          +
+          2
+          
+          HBr
+        
+      
+    
+    {\displaystyle {\ce {HOCH2(CHOH)4CHO + Br2 +H2O -> HOCH2(CHOH)4COOH + 2HBr}}}
+  
+
+Glucose tạo este chứa 5 gốc acid chứng tỏ phân tử có 5 nhóm hydroxil -OH.
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          CHO
+          +
+          5
+          
+          
+            Ac
+            
+              2
+            
+            
+              
+            
+          
+          O
+          ⟶
+          
+            AcOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              (
+              CHOAc
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          CHO
+          +
+          5
+          
+          
+            CH
+            
+              3
+            
+            
+              
+            
+          
+          COOH
+        
+      
+    
+    {\displaystyle {\ce {HOCH2(CHOH)4CHO + 5Ac2O-> AcOCH2(CHOAc)4CHO + 5CH3COOH}}}
+  
+  (Ac2O là (CH3CO)2O)
+
+Glucose tác dụng với Cu(OH)2 tạo thành dung dịch màu xanh lam, chứng tỏ phân tử glucose có nhiều nhóm OH kề nhau.
+b) Kết luận
+
+Glucose là hợp chất hữu cơ tạp chức, ở dạng mạch hở phân tử có cấu tạo của một aldehyde đơn chức và alcohol 5 chức. Công thức cấu tạo của glucose mạch hở như sau:
+
+  
+    
+      
+        
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          OH
+          
+            −
+          
+          CHOH
+          
+            −
+          
+          CHOH
+          
+            −
+          
+          CHOH
+          
+            −
+          
+          CHOH
+          
+            −
+          
+          CH
+          
+            =
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {CH2OH - CHOH - CHOH - CHOH - CHOH - CH=O}}}
+  
+
+Hoặc viết gọn hơn là: 
+  
+    
+      
+        
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          OH
+          
+            
+              [
+              CHOH
+              ]
+            
+            
+              4
+            
+            
+              
+            
+          
+          CHO
+        
+      
+    
+    {\displaystyle {\ce {CH2OH [CHOH]4 CHO}}}
+
+Dạng mạch vòng
+Việc xem xét các cấu trúc của glucose ở trên là các hợp chất mạch hở không phù hợp với một số tính chất hóa học và vật lý của glucose. Thí dụ như sự xuất hiện tính chất đặc biệt của một trong nhiều nhóm hydroxyl, nhóm cacbonyl không cho tính chất điển hình của một andehit như không cộng hợp NaHSO4, phản ứng màu với acid fuchsinsunfurous (thuốc thử Sip) không xảy ra, dải hấp thụ trên phổ hồng ngoại của dao động hóa trị C=O của D-glucose không xuất hiện, các monosacrit được ester hóa hoàn toàn (thí dụ tạo các acetate), độ quay cực của các dung dịch mới điều chế của các monosacarit tinh thể bị thay đổi theo thời gian. Một hiện tượng đáng ngạc nhiên hơn là các monosacarit và một số dẫn xuất của chúng (các acetal và các ester) tồn tại ít nhất ở hai dạng đồng phân lập thể.
+
+Hemiacetal và lý giải mạch vòng
+Khi cho andehit tác dụng với alcohol ta có thể thu được hemiacetal. Phản ứng này có ý nghĩa rất quan trọng trong trường hợp của glucose, khi cả hai nhóm CH=O và OH cùng thuộc về một phân tử. Nhóm OH tham gia vào phản ứng này với nhóm CH=O trên cùng một phân tử glucose có thể là nhóm OH ở carbon vị trí số 4 (tạo vòng furanose-5 cạnh) hoặc nhóm OH ở carbon vị trí số 5 (tạo vòng pyranose-6 cạnh). Trong đó tạo vòng pyranose chiếm ưu thế hơn cả. Việc tạo từ dạng mạch hở sang dạng mạch vòng sẽ giải phóng bớt năng lượng giúp phân tử glucose trở nên bền hơn.
+
+Dạng mạch hở và các dạng mạch vòng của của glucose trong cân bằng tồn tại với lượng không bằng nhau, mà đồng phân nào bền hơn thì sẽ chiếm ưu thế. Như vậy, theo nguyên tắc thì các vòng chiếm ưu thế sẽ là vòng pyranose. Thí dụ, D-glucose trong nước trung hòa ở nhiệt độ phòng được biểu hiện chủ yếu ở dạng pyranose (α-D-glucopyranose: 36%, β-D-glucopyranose: 64%). Các dạng hở và vòng furanose tồn tại với lượng rất nhỏ (mạch hở: <0,03%, α-D-glucofuranose: <0,1%, β-D-glucofuranose:<0,1%), không đáng kể, nhưng quan trọng là phải chú ý rằng sự chuyển hóa lẫn nhau ở các dạng mạch vòng đều được thực hiện qua dạng hở..
+
+Tính chất hoá học
+Dạng mạch vòng
+Khi cho một lượng nhỏ khí HCl đi qua dung dịch D-glucose trong methanol(CH3OH) sẽ xảy ra phản ứng tạo Methyl-D-glucoside.
+
+Dạng mạch hở
+Tính chất của alcohol đa chức
+Tác dụng với Cu(OH)2
+Trong dung dịch, ở nhiệt độ thường glucose hòa tan Cu(OH)2 cho dung dịch phức đồng-glucose có màu xanh lam:
+
+  
+    
+      
+        
+          2
+          
+          
+            C
+            
+              6
+            
+            
+              
+            
+          
+          
+            H
+            
+              12
+            
+            
+              
+            
+          
+          
+            O
+            
+              6
+            
+            
+              
+            
+          
+          +
+          Cu
+          
+            
+              (
+              OH
+              )
+            
+            
+              2
+            
+            
+              
+            
+          
+          ⟶
+          
+            
+              (
+              
+                C
+                
+                  6
+                
+                
+                  
+                
+              
+              
+                H
+                
+                  11
+                
+                
+                  
+                
+              
+              
+                O
+                
+                  6
+                
+                
+                  
+                
+              
+              )
+            
+            
+              2
+            
+            
+              
+            
+          
+          Cu
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {2C6H12O6 + Cu(OH)2-> (C6H11O6)2Cu +2H2O}}}
+
+Phản ứng tạo ester
+Khi tác dụng với anhydride acetic, glucose có thể tạo ester 5 gốc acetate trong phân tử.
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          +
+          5
+          
+          
+            Ac
+            
+              2
+            
+            
+              
+            
+          
+          O
+          ⟶
+          
+            AcOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOAc
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          +
+          5
+          
+          
+            CH
+            
+              3
+            
+            
+              
+            
+          
+          COOH
+        
+      
+    
+    {\displaystyle {\ce {HOCH2-(CHOH)4-CHO + 5Ac2O-> AcOCH2-(CHOAc)4-CHO + 5CH3COOH}}}
+
+Tính chất của aldehyde
+Thể hiện tính khử của nhóm CHO
+Phản ứng tráng bạc: cho vào ống nghiệm sạch 1ml dung dịch AgNO3 1%, sau đó nhỏ từng giọt dung dịch NH3 5% và lắc đều đến khi kết tủa vừa tan hết. Thêm tiếp 1 ml dung dịch glucose. Đun nóng nhẹ ống nghiệm. Trên thành ống nghiệm xuất hiện một lớp bạc sáng như gương.
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          +
+          2
+          
+          
+            [
+            Ag
+            
+              
+                (
+                
+                  NH
+                  
+                    3
+                  
+                  
+                    
+                  
+                
+                )
+              
+              
+                2
+              
+              
+                
+              
+            
+            ]
+          
+          OH
+          ⟶
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            COONH
+            
+              4
+            
+            
+              
+            
+          
+          +
+          2
+          
+          Ag
+          +
+          3
+          
+          
+            NH
+            
+              3
+            
+            
+              
+            
+          
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {HOCH2-(CHOH)4-CHO + 2[Ag(NH3)2]OH-> HOCH2-(CHOH)4-COONH4 + 2Ag + 3NH3 + H2O}}}
+  
+
+Ngoài ra nhóm CHO của glucose còn có các phản ứng khác như:
+Với dung dịch brom cho acid gluconic:
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          +
+          
+            Br
+            
+              2
+            
+            
+              
+            
+          
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+          ⟶
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          COOH
+          +
+          2
+          
+          HBr
+        
+      
+    
+    {\displaystyle {\ce {HOCH2-(CHOH)4-CHO + Br2 +H2O-> HOCH2-(CHOH)4-COOH + 2HBr}}}
+  
+ (dung dịch nhạt màu dần do mất bớt đi Br2)
+Với kết tủa Cu(OH)2 trong môi trường dung dịch base mạnh:
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          +
+          2
+          
+          Cu
+          
+            
+              (
+              OH
+              )
+            
+            
+              2
+            
+            
+              
+            
+          
+          +
+          NaOH
+          ⟶
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          COONa
+          +
+          
+            Cu
+            
+              2
+            
+            
+              
+            
+          
+          O
+          +
+          3
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {HOCH2-(CHOH)4-CHO + 2Cu(OH)2 + NaOH-> HOCH2-(CHOH)4-COONa + Cu2O + 3H2O}}}
+  
+  (xuất hiện kết tủa đỏ gạch của Cu2O)
+Với dung dịch HNO3 với tính oxy hóa mạnh hơn còn oxy hóa cả nhóm HOCH2 ở vị trí C6 thành nhóm COOH cho acid glucaric:
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          
+            
+              →
+              
+                
+                  H
+                  N
+                  O
+                  3
+                
+              
+            
+          
+          HOOC
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          COOH
+        
+      
+    
+    {\displaystyle {\ce {HOCH2-(CHOH)4-CHO ->[{HNO3}] HOOC-(CHOH)4-COOH}}}
+
+Thể hiện tính oxy hóa của nhóm CHO
+Khi dẫn khí hydro vào dung dịch  glucose đun nóng (xúc tác Ni), thu được một polialcohol có tên là sobitol:
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              →
+              
+                
+                  t
+                  
+                    °
+                  
+                
+              
+              
+                
+                  N
+                  i
+                
+              
+            
+          
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          OH
+        
+      
+    
+    {\displaystyle {\ce {HOCH2-(CHOH)4-CHO + H2 ->[{Ni}][{t°}] HOCH2-(CHOH)4-CH2OH}}}
+  
+
+Ngoài ra còn có thể dùng tác nhân khử mạnh hơn như NaBH4
+
+  
+    
+      
+        
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHO
+          
+            
+              →
+              
+                
+                  H
+                  2
+                  O
+                
+              
+              
+                
+                  N
+                  a
+                  B
+                  H
+                  4
+                
+              
+            
+          
+          
+            HOCH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            
+              (
+              CHOH
+              )
+            
+            
+              4
+            
+            
+              
+            
+          
+          
+            −
+          
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          OH
+        
+      
+    
+    {\displaystyle {\ce {HOCH2-(CHOH)4-CHO ->[{NaBH4}][{H2O}] HOCH2-(CHOH)4-CH2OH}}}
+
+Phản ứng lên men
+Dưới tác dụng của các enzym khác nhau, phân tử glucose tham gia vào một số phản ứng lên men tạo  thành các sản phẩm cuối cùng như ethanol, acid butyric, acid lactic, acid citric,... Thí dụ:
+Lên men rượu: 
+  
+    
+      
+        
+          
+            C
+            
+              6
+            
+            
+              
+            
+          
+          
+            H
+            
+              12
+            
+            
+              
+            
+          
+          
+            O
+            
+              6
+            
+            
+              
+            
+          
+          ⟶
+          2
+          
+          
+            C
+            
+              2
+            
+            
+              
+            
+          
+          
+            H
+            
+              5
+            
+            
+              
+            
+          
+          OH
+          +
+          2
+          
+          
+            CO
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {C6H12O6-> 2C2H5OH + 2CO2}}}
+  
+
+Lên men butyric: 
+  
+    
+      
+        
+          
+            C
+            
+              6
+            
+            
+              
+            
+          
+          
+            H
+            
+              12
+            
+            
+              
+            
+          
+          
+            O
+            
+              6
+            
+            
+              
+            
+          
+          ⟶
+          
+            CH
+            
+              3
+            
+            
+              
+            
+          
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          COOH
+          +
+          2
+          
+          
+            CO
+            
+              2
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {C6H12O6-> CH3CH2CH2COOH + 2CO2 +2H2}}}
+  
+
+Lên men lactic:  
+  
+    
+      
+        
+          
+            C
+            
+              6
+            
+            
+              
+            
+          
+          
+            H
+            
+              12
+            
+            
+              
+            
+          
+          
+            O
+            
+              6
+            
+            
+              
+            
+          
+          ⟶
+          2
+          
+          
+            CH
+            
+              3
+            
+            
+              
+            
+          
+          
+            −
+          
+          CHOH
+          
+            −
+          
+          COOH
+        
+      
+    
+    {\displaystyle {\ce {C6H12O6-> 2CH3-CHOH-COOH}}}
+  
+
+Lên men citric:   
+  
+    
+      
+        
+          
+            C
+            
+              6
+            
+            
+              
+            
+          
+          
+            H
+            
+              12
+            
+            
+              
+            
+          
+          
+            O
+            
+              6
+            
+            
+              
+            
+          
+          ⟶
+          HOOC
+          
+            −
+          
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          C
+          
+            (
+            OH
+            )
+          
+          
+            (
+            COOH
+            )
+          
+          
+            −
+          
+          
+            CH
+            
+              2
+            
+            
+              
+            
+          
+          
+            −
+          
+          COOH
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {C6H12O6-> HOOC-CH2-C(OH)(COOH)-CH2-COOH + 2H2O}}}
+
+Phản ứng thoái biến giảm mạch glucose
+Thoái biến Ruff
+Trong phương pháp này D-glucose bị giảm mất một carbon cho đường D-Arabinose:
+
+Điều chế và ứng dụng
+Điều chế
+Trong công nghiệp, glucose được điều chế bằng cách thủy phân tinh bột nhờ xúc tác acid chlohidric (HCl) loãng, hoặc enzim. Người ta cũng thủy phân cellulose (có trong vỏ bào, mùn cưa) nhờ xúc tác acid chlohidric đặc thành glucose để làm nguyên liệu sản xuất ethanol. Hai phương pháp đó đều được tóm tắt bằng phương trình phản ứng như sau:
+
+  
+    
+      
+        
+          
+            (
+            
+              C
+              
+                6
+              
+              
+                
+              
+            
+            
+              H
+              
+                10
+              
+              
+                
+              
+            
+            
+              O
+              
+                5
+              
+              
+                
+              
+            
+            )
+          
+          n
+          
+            
+              →
+              
+                
+                  t
+                  
+                    °
+                  
+                
+              
+              
+                
+                  H
+                  +
+                
+              
+            
+          
+          
+            nC
+            
+              6
+            
+            
+              
+            
+          
+          
+            H
+            
+              12
+            
+            
+              
+            
+          
+          
+            O
+            
+              6
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {(C6H10O5)n ->[{H+}][{t°}] nC6H12O6}}}
+  
+
+Trong tự nhiên, glucose được tổng hợp trong cây xanh nhờ quá trình quang hợp phức tạp có thể được viết đơn giản bằng phương trình hóa học sau:
+
+  
+    
+      
+        
+          6
+          
+          
+            CO
+            
+              2
+            
+            
+              
+            
+          
+          +
+          12
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+          
+            
+              →
+              
+                
+                  s
+                  u
+                  n
+                  l
+                  i
+                  g
+                  h
+                  t
+                
+              
+              
+                
+                  c
+                  h
+                  l
+                  o
+                  r
+                  o
+                  p
+                  h
+                  y
+                  l
+                  l
+                
+              
+            
+          
+          
+            C
+            
+              6
+            
+            
+              
+            
+          
+          
+            H
+            
+              12
+            
+            
+              
+            
+          
+          
+            O
+            
+              6
+            
+            
+              
+            
+          
+          +
+          6
+          
+          
+            O
+            
+              2
+            
+            
+              
+            
+          
+          +
+          6
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {6CO2 + 12H2O ->[{chlorophyll}][{sunlight}] C6H12O6 + 6O2 + 6H2O}}}
+
+Ứng dụng và chức năng của glucose trong cơ thể
+Glucose là chất dinh dưỡng có giá trị của con người, nhất là đối với trẻ em, người già. Trong y học, glucose được dùng làm thuốc tăng lực. Trong công nghiệp, glucose được dùng để tráng gương, tráng ruột  phích và là sản phẩm trung gian trong sản xuất ethanol từ các nguyên liệu có chứa tinh bột và cellulose.
+Glucose giúp các hỗn hợp có pha đường không bị hiện lên những hạt đường nhỏ khi để lâu (hiện tượng hồi đường hay lại đường). Đồng thời nó cũng giúp bánh kẹo lâu bị khô và giữ được độ mềm. Nó cũng được sử dụng trong quá trình làm kem để giữ hỗn hợp nước và đường mịn, không bị hồi đường. Nó còn giúp chúng ta sản xuất Vitamin C và pha huyết thanh. Nói chung, trong công nghiệp thực phẩm, glucose được sử dụng làm chất bảo quản
+Glucose là nguồn năng lượng chủ yếu và trực tiếp của cơ thể, được dự trữ ở gan dưới dạng glycogen.
+Thành phần tham gia vào cấu trúc của tế bào (RNA và DNA) và một số chất đặc biệt khác (Mucopolysaccharid, héparin, acid hyaluronic,chondroitin ...).
+Glucose được sử dụng để tạo năng lượng cần thiết cho sự sống, quá trình này diễn ra trong tế bào. Việc sử dụng glucose của tế bào phụ thuộc vào hoạt động của màng tế bào dưới tác dụng của Insuline (ngoại trừ các tế bào não, tổ chức thần kinh, tế bào máu, tủy thận và thủy tinh thể).
+3. Sinh học và sự liên quan
+- Glucose giúp các tế bào trong cơ thể hoạt động: Các tế bào hồng duy trì năng lượng cho cơ thể rất cần glucose. Gan có nhiệm vụ giữ glucose thành một nguồn năng lượng có tên là glycogen sau đó phân phối đều đến cơ thể. Song song với đó là giữ cho lượng máu trong cơ thể luôn ở trạng thái ổn định.
+
+Tham khảo
+What is Glucose

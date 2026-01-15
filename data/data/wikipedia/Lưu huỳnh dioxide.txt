@@ -1,0 +1,718 @@
+# Lưu huỳnh dioxide
+
+Lưu huỳnh dioxide (hay còn gọi là anhydride sunfurơ, lưu huỳnh (IV) oxide, sulfur dioxide) là một hợp chất hóa học với công thức 
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {SO2}}}
+  
+. Chất khí này là sản phẩm chính của sự đốt cháy hợp chất lưu huỳnh và nó là một mối lo môi trường rất đáng kể. 
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {SO2}}}
+  
+ thường được mô tả là "mùi hôi của lưu huỳnh bị đốt cháy". Lưu huỳnh dioxide là một khí vô cơ không màu, nặng hơn không khí. Nó có khả năng làm vẩn đục nước vôi trong, làm mất màu dung dịch brom và làm mất màu cánh hoa hồng.
+
+Tính chất hóa học
+Lưu huỳnh dioxide là một oxide acid, khi tan trong nước tạo thành dung dịch acid sulfurơ (
+  
+    
+      
+        
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              3
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {H2SO3}}}
+  
+).
+
+  
+    
+      
+        
+          S
+          +
+          
+            O
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              →
+              
+                
+                  t
+                  o
+                
+              
+            
+          
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {S + O2 ->[t^o] SO2}}}
+  
+
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+          ⟶
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              3
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {SO2 + H2O -> H2SO3}}}
+  
+
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {SO2}}}
+  
+ là chất khử khi tác dụng một chất oxy hóa mạnh:
+
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          +
+          
+            Br
+            
+              2
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+          ⟶
+          2
+          
+          HBr
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              4
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {SO2 + Br2 + 2H2O -> 2HBr + H2SO4}}}
+  
+ (Phản ứng làm mất màu nước brom)
+
+  
+    
+      
+        
+          5
+          
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            KMnO
+            
+              4
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {5SO2 + 2KMnO4 + 2H2O}}}
+  
+ 
+  
+    
+      
+        
+          ⟶
+          
+            K
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              4
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            MnSO
+            
+              4
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              4
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {-> K2SO4 + 2 MnSO4 + 2H2SO4}}}
+  
+
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {SO2}}}
+  
+ là chất oxy hóa khi tác dụng với chất khử mạnh hơn
+
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          S
+          ⟶
+          3
+          
+          S
+          +
+          2
+          
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+        
+      
+    
+    {\displaystyle {\ce {SO2 + 2H2S -> 3S + 2H2O}}}
+  
+
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          +
+          2
+          
+          Mg
+          ⟶
+          S
+          +
+          2
+          
+          MgO
+        
+      
+    
+    {\displaystyle {\ce {SO2 + 2Mg -> S + 2MgO}}}
+
+Tác hại
+Lưu huỳnh dioxide là một trong những chất gây ô nhiễm môi trường. Nó sinh ra như là sản phẩm phụ trong quá trình đốt cháy than đá, dầu, khí đốt.
+Nó là một trong những chất gây ra mưa acid ăn mòn các công trình, phá hoại cây cối, biến đất đai thành hoang mạc.
+Khí 
+  
+    
+      
+        
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {SO2}}}
+  
+ gây bệnh cho người như viêm phổi, đau mắt, viêm đường hô hấp...
+
+Điều chế
+Trong phòng thí nghiệm:
+
+  
+    
+      
+        
+          
+            Na
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              3
+            
+            
+              
+            
+          
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              4
+            
+            
+              
+            
+          
+          ⟶
+          
+            Na
+            
+              2
+            
+            
+              
+            
+          
+          
+            SO
+            
+              4
+            
+            
+              
+            
+          
+          +
+          
+            H
+            
+              2
+            
+            
+              
+            
+          
+          O
+          +
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          
+            ↑
+          
+        
+      
+    
+    {\displaystyle {\ce {Na2SO3 + H2SO4 -> Na2SO4 + H2O + SO2 ^}}}
+  
+
+Trong công nghiệp:
+Đốt lưu huỳnh: 
+  
+    
+      
+        
+          S
+          +
+          
+            O
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              →
+              
+                
+                  t
+                  o
+                
+              
+            
+          
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          
+            ↑
+          
+        
+      
+    
+    {\displaystyle {\ce {S + O2 ->[t^o] SO2 ^}}}
+  
+
+Đốt pyrit (
+  
+    
+      
+        
+          
+            FeS
+            
+              2
+            
+            
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\ce {FeS2}}}
+  
+): 
+  
+    
+      
+        
+          4
+          
+          
+            FeS
+            
+              2
+            
+            
+              
+            
+          
+          +
+          11
+          
+          
+            O
+            
+              2
+            
+            
+              
+            
+          
+          
+            
+              →
+              
+                
+                  t
+                  o
+                
+              
+            
+          
+          2
+          
+          
+            Fe
+            
+              2
+            
+            
+              
+            
+          
+          
+            O
+            
+              3
+            
+            
+              
+            
+          
+          +
+          8
+          
+          
+            SO
+            
+              2
+            
+            
+              
+            
+          
+          
+            ↑
+          
+        
+      
+    
+    {\displaystyle {\ce {4FeS2 + 11O2 ->[t^o] 2Fe2O3 + 8SO2 ^}}}
+  
+
+
+== Tham khảo ==

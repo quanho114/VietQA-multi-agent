@@ -1,0 +1,7 @@
+{
+  "name": "VietQA Multi-Agent System",
+  "description": "A sophisticated multi-agent RAG system for Vietnamese multi-topic question answering, featuring intelligent routing, logic solving, and knowledge retrieval.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

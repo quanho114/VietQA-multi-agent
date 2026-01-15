@@ -1,0 +1,24 @@
+# Hóa trị
+
+Hóa trị của một nguyên tố được xác định bằng số liên kết hóa học mà một nguyên tử của nguyên tố đó tạo nên trong phân tử. Hóa trị của nguyên tố trong hợp chất ion được gọi là điện hóa trị, có giá trị bằng với điện tích của ion tạo thành từ nguyên tố đó. Hóa trị của nguyên tố trong hợp chất cộng hóa trị được gọi là cộng hóa trị, có giá trị bằng với số liên kết cộng hóa trị mà nguyên tử của nguyên tố đó tạo được với nguyên tử của nguyên tố khác trong hợp chất hóa học.
+Những năm gần đây, song song với khái niệm này người ta hay dùng một khái niệm khác gọi là số oxy hóa của nguyên tố. Tuy không có ý nghĩa vật lý cụ thể như hóa trị song nhưng trong khái niệm thì số oxy hóa có nhiều tiện lợi về mặt thực hành (chẳng hạn khi cân bằng phản ứng hóa học).
+
+Hóa trị cao nhất của các nguyên tố trong hợp chất
+Đối với hóa trị của nguyên tố trong hợp chất ion (điện hóa trị), hóa trị dương cao nhất của những nguyên tố s, p nhìn chung bằng đúng số electron lớp ngoài cùng, trừ một vài ngoại lệ như đồng (Cu), bạc (Ag), vàng (Au),... Hóa trị dương cao nhất của những nguyên tố d bằng tổng số electron phân lớp s của lớp sát lớp ngoài cùng và một vài electron của lớp sát ngoài cùng mà nguyên tử có thể nhường ra. Đối với hóa trị của nguyên tố trong hợp chất cộng hóa trị (cộng hóa trị), cần biết chính xác công thức cấu tạo electron của phân tử thì mới xác định đúng hóa trị.
+
+Trạng thái ở nhiệt độ và áp suất tiêu chuẩn
+
+Màu số nguyên tử đỏ là chất khí ở nhiệt độ và áp suất tiêu chuẩn
+Màu số nguyên tử lục là chất lỏng ở nhiệt độ và áp suất tiêu chuẩn
+Màu số nguyên tử đen là chất rắn ở nhiệt độ và áp suất tiêu chuẩn
+Tỷ lệ xuất hiện tự nhiên
+
+(Lưu ý: Nitrogen có hóa trị cao nhất là IV theo tài liệu sửa đổi.)
+
+Bảng hóa trị của các nguyên tố và nhóm nguyên tử
+Đây là bảng liệt kê một số hóa trị của các nguyên tố hóa học và một số nhóm nguyên tử thường gặp:Tập tin:Vieclam123BangHoaTri8.gif
+
+Còn đây là hóa trị của một số nhóm nguyên tử quan trọng:
+
+
+== Tham khảo ==

@@ -1,0 +1,44 @@
+| | |
+| --- | --- |
+| **Tính năng Tạo tài khoản· Hướng dẫn người mới· Quy định· Viết bài mới· Chỗ thử· Câu hỏi thường gặp· Sách hướng dẫn· Dịch bài· Thêm chú thích· Thảo luận· Liên hệ bảo quản viên****Tiêu chuẩn bài viết Đủ độ nổi bật, văn phong trung lập và có nguồn đáng tin cậy· Không spam quảng cáo· Không vi phạm bản quyền· Cẩm nang biên soạn** | ") |
+
+Bách khoa toàn thư mở Wikipedia
+
+**An toàn thông tin** là hành động ngăn cản, phòng ngừa sự sử dụng, truy cập, tiết lộ, chia sẻ, phát tán, ghi lại hoặc phá hủy thông tin chưa có sự cho phép. Ngày nay vấn đề an toàn thông tin được xem là một trong những quan tâm hàng đầu của xã hội, có ảnh hưởng rất nhiều đến hầu hết các ngành khoa học tự nhiên, kỹ thuật, khoa học xã hội và kinh tế.
+
+## Định nghĩa
+
+\ [sửa \| sửa mã nguồn\]
+
+Định nghĩa của an toàn thông tin được nêu ra từ nhiều nguồn khác nhau,[\[1\]](https://vi.wikipedia.org/wiki/An_to%C3%A0n_th%C3%B4ng_tin#cite_note-1) chúng ta có thể hiểu theo nhiều cách sau: "Là sự bảo toàn của việc bảo mật, toàn vẹn và tính sẵn có của thông tin: Chú ý: Những đặc tính khác như: xác thực, sự tự chịu trách nhiệm với thông tin, không thể chối cãi và độ tin cậy cũng có thể liên quan tới định nghĩa" (ISO/IEC 27000:2009).[\[2\]](https://vi.wikipedia.org/wiki/An_to%C3%A0n_th%C3%B4ng_tin#cite_note-2)
+
+## Tiêu chuẩn
+
+\ [sửa \| sửa mã nguồn\]
+
+Trên trường quốc tế Tiêu chuẩn Anh BS 7799") "Hướng dẫn về quản lý an toàn thông tin", được công bố lần đầu tiên vào năm 1995, đã được chấp nhận. Xuất phát từ phần 1 của Tiêu chuẩn Anh BS 77999 là tiêu chuẩn ISO/IEC 17799:2000") mà hiện nay tồn tại dưới phiên bản được sửa đổi ISO/IEC 17799:2005").
+
+Nội dung ISO/IEC 17799:2005 bao gồm 134 biện pháp cho an toàn thông tin và được chia thành 12 nhóm:
+
+- Chính sách an toàn thông tin ( _Information security policy_): chỉ thị và hướng dẫn về an toàn thông tin
+- Tổ chức an toàn thông tin ( _Organization of information security_): tổ chức biện pháp an toàn và quy trình quản lý.
+- Quản lý tài sản ( _Asset management_): trách nhiệm và phân loại giá trị thông tin
+- An toàn tài nguyên con người ( _Human resource security_): bảo đảm an toàn
+- An toàn vật lý và môi trường ( _Physical and environmental security_)
+- Quản lý vận hành và trao đổi thông tin ( _Communications and operations management_)
+- Kiểm soát truy cập ( _Access control_)
+- Thu nhận, phát triển và bảo quản các hệ thống thông tin ( _Information systems acquisition, development and maintenance_)
+- Quản lý sự cố mất an toàn thông tin ( _Information security incident management_)
+- Quản lý duy trì khả năng tồn tại của doanh nghiệp ( _Business continuity management_)
+- Tuân thủ các quy định pháp luật ( _Compliance_)
+- Quản lý rủi ro ( _Risk Management_)
+
+Tiêu chuẩn ISO/IEC 27001:2005") phát triển từ phần 2 của BS 7799. Tiêu chuẩn này quy định các yêu cầu đối với một hệ thống quản lý an toàn thông tin và tương tự như ISO 9001 là một tiêu chuẩn về quản lý có thể được cấp giấy chứng nhận.
+
+## Đọc thêm
+
+\ [sửa \| sửa mã nguồn\]
+
+- Bảo vệ dữ liệu cá nhân
+- An toàn dữ liệu")
+- Danh sách các trường đại học trọng điểm đào tạo nhân lực an toàn thông tin ở Việt Nam
