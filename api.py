@@ -14,25 +14,8 @@ from src.utils.llm import set_large_model_override, get_available_large_models
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Preload models on startup."""
-    print("[Startup] Preloading models...")
-    
-    # Skip vector store preload for faster startup
-    # try:
-    #     from src.utils.ingestion import get_vector_store
-    #     get_vector_store()
-    #     print("[Startup] Vector store ready")
-    # except Exception as e:
-    #     print(f"[Startup] Warning: Could not preload vector store: {e}")
-    #     print("[Startup] RAG will be unavailable, but other routes will work")
-    
-    # Preload graph
-    try:
-        get_graph()
-        print("[Startup] Graph ready")
-    except Exception as e:
-        print(f"[Startup] Warning: Could not preload graph: {e}")
-    
+    """Fast startup - lazy load models on first request."""
+    print("[Startup] Server starting (models will load on first request)...")
     print("[Startup] Server ready!")
     yield
 
