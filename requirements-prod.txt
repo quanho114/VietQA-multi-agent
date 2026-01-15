@@ -5,11 +5,15 @@ pydantic==2.12.5
 pydantic-settings==2.12.0
 python-dotenv==1.2.1
 
-# LangChain core (without heavy dependencies)
+# LangChain
 langchain==1.1.0
 langchain-core==1.1.0
-langchain-openai==0.3.0
+langchain-community==0.4.1
+langchain-text-splitters==1.0.0
 langgraph==1.0.4
+
+# LangChain integrations
+langchain-openai
 
 # HTTP client
 httpx==0.28.1
@@ -17,3 +21,8 @@ requests==2.32.5
 
 # Jinja2 for templates
 jinja2==3.1.6
+
+# Other essentials
+tenacity==9.1.2
+pyyaml==6.0.3
+jsonpatch==1.33
