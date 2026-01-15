@@ -1,288 +1,157 @@
-# VNPT AI RAG Pipeline
+# VietQA Multi-Agent System
 
-Pipeline designed for the VNPT AI Hackathon (Track 2).
+Hệ thống trả lời câu hỏi trắc nghiệm tiếng Việt sử dụng kiến trúc Multi-Agent với LangGraph.
 
-This project implements a modular, model-agnostic workflow using **LangGraph** to intelligently route questions, execute Python code for complex reasoning, and retrieve knowledge from a persistent vector store.
+**Live Demo**: [https://vietqa-multi-agent.web.app](https://vietqa-multi-agent.web.app)
 
-## Key Features
+## Tính năng
 
-- **Intelligent Workflow**:
-  - Utilizes a **Router Node** to classify questions into distinct domains: *Math/Logic*, *Knowledge (History/Culture/Law)*, *Reading Comprehension*, or *Toxic*.
-  - Routes each question to the most specialized solver for optimal accuracy.
+### Multi-Agent Architecture
+- **Router Agent**: Phân loại câu hỏi và định tuyến đến agent phù hợp
+- **Logic/Math Agent**: Giải toán và logic với Code Execution
+- **Knowledge RAG Agent**: Truy xuất kiến thức từ Vector Database
+- **Direct Agent**: Trả lời trực tiếp các câu hỏi đơn giản
+- **Toxic Detection**: Phát hiện và từ chối nội dung không phù hợp
 
-- **Safety & Policy Compliance**:
-  - **Toxic Content Detection**: Sensitive or policy-violating content is identified immediately at the routing stage.
-  - **Fast-Track Refusal**: Automatically selects the appropriate refusal option without invoking heavy reasoning models, saving cost and time.
+### Modern Frontend
+- React + TypeScript + Vite
+- Tailwind CSS với Dark/Light mode
+- Real-time Agent Workflow Visualization
+- Chat Mode & Multiple Choice Mode
 
-- **Program-Aided Language Models (PAL)**:
-  - **Code Agent**: Solves math and logic problems by generating and executing Python code via a local REPL, rather than relying solely on LLM hallucination.
-  - **Self-Correction Loop**: The agent iteratively executes code, captures output, and if an error occurs, attempts to correct its own code (up to 5 retry steps).
-  - **Syntax Validation**: Validates Python syntax before execution to catch errors early.
-  - **Placeholder Detection**: Detects incomplete/placeholder code and requests complete solutions.
-  - **Fallback Reasoning**: Falls back to text-based reasoning when code execution fails.
+### User Management
+- Firebase Authentication (Google, GitHub, Email)
+- Role-based Access Control:
+  - **USER**: Sử dụng với quota giới hạn
+  - **ADMIN**: Quản lý quota users, xem logs
+  - **SUPERVISOR**: Quản lý admin, full access
 
-- **Advanced RAG with Reranking**:
-  - **Two-Stage Retrieval**: Retrieves top-k documents (default: 10), then reranks to select most relevant (default: 3).
-  - **LLM-Based Reranking**: Uses small model to choose document relevance for better precision.
-  - **Keyword Boost Fallback**: Falls back to keyword matching if LLM reranking fails.
-  - **Title-Aware Embedding**: Prepends document titles to chunks for improved semantic matching.
-
-- **Answer Extraction**:
-  - **Explicit Pattern Matching**: Only extracts answers from explicit lines (e.g., "Đáp án: A", "Answer: B").
-  - **Safe Fallback**: Returns controlled defaults instead of guessing from ambiguous responses.
-
-- **Robust Checkpointing & Resumability**:
-  - **Real-time Saving**: Every processed question is immediately saved to `inference_log.jsonl`.
-  - **Seamless Resume**: If the pipeline is interrupted (e.g., system crash, power loss), simply re-running the command will skip processed questions and continue exactly where it left off.
-
-- **Smart Rate Limit Handling**:
-  - **Auto-Detection**: Automatically detects API quota limits (HTTP 429/401 errors).
-  - **Graceful Shutdown**: Upon hitting a limit, the pipeline safely stops execution, consolidates all logs, and generates an emergency CSV submission file to ensure no progress is lost.
-
-- **Multi-Source Ingestion**:
-  - **Firecrawl Integration**: Capability to crawl single pages, full domains, or perform topic-based searches.
-  - **Universal Document Support**: Ingests JSON, PDF, DOCX, and TXT files directly into the Qdrant Vector DB.
-  - **Advanced Normalization**: Automatic Unicode normalization and whitespace cleaning for Vietnamese text.
-  - **Context-Rich Chunks**: Document titles are prepended to chunks for better embedding context.
-
-## Architecture
-
-The pipeline is orchestrated by a **LangGraph StateGraph**:
-
-```mermaid
-graph TD
-    Start([Input Question]) --> RouterNode{Router Node<br/>Small Model}
-    
-    RouterNode -- "Math/Logic" --> LogicSolver[Logic Solver - Code Agent<br/>Large Model]
-    RouterNode -- "History/Culture/Law" --> KnowledgeRAG[Knowledge RAG<br/>Large Model]
-    RouterNode -- "Reading/General" --> DirectAnswer[Direct Answer - Zero-shot<br/>Large Model]
-    RouterNode -- "Toxic/Sensitive" --> End([Final Answer<br/>Refusal Option])
-    
-    subgraph "Knowledge Processing"
-        KnowledgeRAG --> Retrieve[Retrieve Top-K]
-        Retrieve --> Rerank[LLM Reranking<br/>Small Model]
-        Rerank --> Generate[Generate Answer]
-        Retrieve <--> VectorDB[(Qdrant Local Disk)]
-        VectorDB <..- IngestionScript[Ingestion Logic<br/>Title-Aware Chunks]
-    end
-    
-    subgraph "Logic Processing"
-        LogicSolver --> CodeExec[Python REPL<br/>Syntax Validation]
-        CodeExec --> SelfCorrect{Success?}
-        SelfCorrect -- "Error" --> CodeExec
-        SelfCorrect -- "Yes" --> ExtractAns[Extract Answer]
-        SelfCorrect -- "Max Retries" --> Fallback[Text Reasoning<br/>Fallback]
-    end
-    
-    ExtractAns --> End
-    Fallback --> End
-    Generate --> End
-    DirectAnswer --> End
-```
+### Admin Dashboard
+- Quản lý users và quota
+- Access logs real-time
+- Role management (Supervisor only)
 
 ## Tech Stack
 
-| Component | Implementation |
-| :--- | :--- |
-| **Orchestration** | LangGraph, LangChain |
-| **Package Manager** | uv |
-| **Vector DB** | Qdrant (Local Persistence) |
-| **Embedding** | VNPT API / BKAI Vietnamese Bi-encoder |
-| **Reranking** | LLM-based (Small Model) with keyword fallback |
-| **Web Crawler** | Firecrawl API |
-| **Doc Parser** | pypdf, python-docx |
-| **Code Execution** | LangChain Experimental PythonREPL |
-| **Models** | Local HuggingFace or VNPT API (configurable via `.env`) |
+| Component | Technology |
+|-----------|------------|
+| Backend | FastAPI, LangGraph, LangChain |
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
+| Database | Firebase Firestore, Qdrant Vector DB |
+| Auth | Firebase Authentication |
+| Hosting | Firebase Hosting (Frontend), Render (Backend) |
+| LLM | Groq API (Llama, Kimi, GPT) |
 
 ## Quick Start
 
 ### Prerequisites
+- Python >= 3.11
+- Node.js >= 18
+- Firebase Project
+- Groq API Key
 
-  - Python ≥3.12
-  - [uv](https://github.com/astral-sh/uv) (Recommended for fast dependency management)
-  - CUDA-capable GPU (Recommended if running local models)
-
-### Installation
-
-1.  **Clone the repository**
-
-    ```bash
-    git clone https://github.com/duongtruongbinh/vnpt-ai
-    cd vnpt-ai
-    ```
-
-2.  **Install dependencies**
-
-    ```bash
-    uv sync
-    ```
-
-3.  **Configure Environment**
-    Create a `.env` file in the root directory:
-
-    ```env
-    # --- Model Selection ---
-    USE_VNPT_API=False
-
-    # --- Local Models (Used if USE_VNPT_API=False) ---
-    LLM_MODEL_SMALL=/path/to/your/small/model
-    LLM_MODEL_LARGE=/path/to/your/large/model
-    EMBEDDING_MODEL=bkai-foundation-models/vietnamese-bi-encoder
-
-    # --- VNPT API Config (Used if USE_VNPT_API=True) ---
-    VNPT_LARGE_AUTHORIZATION=Bearer <your_token>
-    VNPT_LARGE_TOKEN_ID=<your_token_id>
-    VNPT_LARGE_TOKEN_KEY=<your_token_key>
-
-    VNPT_SMALL_AUTHORIZATION=Bearer <your_token>
-    VNPT_SMALL_TOKEN_ID=<your_token_id>
-    VNPT_SMALL_TOKEN_KEY=<your_token_key>
-
-    VNPT_EMBEDDING_AUTHORIZATION=Bearer <your_token>
-    VNPT_EMBEDDING_TOKEN_ID=<your_token_id>
-    VNPT_EMBEDDING_TOKEN_KEY=<your_token_key>
-    ```
-
-### Usage
-
-#### 1\. Data Collection & Ingestion (Optional)
-
-Expand your knowledge base by crawling websites or adding local documents.
+### Backend Setup
 
 ```bash
-# Crawl a website
-uv run python scripts/crawl.py --url https://example.com --mode links --topic "keyword"
+cd vietnam-multi-agent
 
-# Ingest data into Vector DB
-uv run python scripts/ingest.py data/crawled/*.json --append # for files
-uv run python scripts/ingest.py --dir data/crawled # for directory
+# Create virtual environment
+python -m venv venv
+venv\Scripts\activate  # Windows
+# source venv/bin/activate  # Linux/Mac
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Configure environment
+cp .env.example .env
+# Edit .env with your API keys
+
+# Run backend
+uvicorn api:app --reload --port 8000
 ```
 
-#### 2\. Run the Pipeline
-
-**Option A: Local Development (Resumable)**
-Uses `main.py`. Best for testing and processing large datasets over time.
+### Frontend Setup
 
 ```bash
-uv run python main.py
+cd frontend
+
+# Install dependencies
+npm install
+
+# Configure environment
+cp .env.example .env.local
+# Edit .env.local with your Firebase config
+
+# Run development server
+npm run dev
 ```
-
-**Option B: Docker / Deployment**
-Uses `app.py`. Designed for the competition submission environment.
-
-```bash
-uv run python app.py
-```
-
-### Handling API Limits & Resuming
-
-This pipeline is designed to be **fault-tolerant**:
-
-1.  **Automatic Save**: If the VNPT API returns a Rate Limit error (429/401), the program will:
-
-      * Log the error.
-      * Stop processing new questions immediately.
-      * Consolidate all successful answers into `submission_emergency.csv`.
-      * Exit safely.
-
-2.  **How to Resume**:
-
-      * Wait for your API quota to reset (or switch tokens in `.env`).
-      * Run the same command again (`uv run python main.py`).
-      * The system detects the existing `inference_log.jsonl`, calculates which questions are missing, and **only processes the remaining questions**.
-
-
-
-### Run Instructions for VNPT-AI orgarnizers
-
-To evaluate the submission, please mount the folder containing `private_test.json` and provide the necessary API Keys via environment variables.
-
-**⚠️ Important Notes:**
-
-1. **Volume Mounting:** Do **NOT** mount your data folder to `/code`. This will overwrite the application source code inside the container. Please mount to a separate directory (e.g., `/data`) as shown in the command below.
-2. **API Keys:** The system requires **all 3 sets of keys** (Large, Small, and Embedding) to function correctly.
-
-**Standard Docker Run Command:**
-
-*Assumption: Your `private_test.json` is located at `/path/to/evaluation_data/` on the host machine.*
-
-```bash
-docker run --rm --gpus all \
-  # 1. Mount data to a separate folder (e.g., /data) to preserve source code at /code
-  -v /path/to/evaluation_data:/data \
-  \
-  # 2. Point the system to the mounted input/output paths
-  -e INPUT_FILE_PATH="/data/private_test.json" \
-  -e DATA_OUTPUT_DIR="/data" \
-  \
-  # 3. Enable VNPT API Mode
-  -e USE_VNPT_API="True" \
-  \
-  # 4. Provide API Credentials (REQUIRED)
-  -e VNPT_LARGE_AUTHORIZATION="Bearer <YOUR_TOKEN>" \
-  -e VNPT_LARGE_TOKEN_ID="<YOUR_TOKEN_ID>" \
-  -e VNPT_LARGE_TOKEN_KEY="<YOUR_TOKEN_KEY>" \
-  \
-  -e VNPT_SMALL_AUTHORIZATION="Bearer <YOUR_TOKEN>" \
-  -e VNPT_SMALL_TOKEN_ID="<YOUR_TOKEN_ID>" \
-  -e VNPT_SMALL_TOKEN_KEY="<YOUR_TOKEN_KEY>" \
-  \
-  -e VNPT_EMBEDDING_AUTHORIZATION="Bearer <YOUR_TOKEN>" \
-  -e VNPT_EMBEDDING_TOKEN_ID="<YOUR_TOKEN_ID>" \
-  -e VNPT_EMBEDDING_TOKEN_KEY="<YOUR_TOKEN_KEY>" \
-  \
-  vnpt-ai-submission
-
-```
-
-### 3. Output Verification
-
-After the container finishes execution (look for `[Done] Predictions saved...` in the logs), the result file `submission.csv` will be generated in your host directory (`/path/to/evaluation_data/submission.csv`).
 
 ## Project Structure
 
 ```
-vnpt-ai/
-├── data/                 
-│   ├── qdrant_storage/   # Persistent Vector DB (pre-built)
-│   └── crawl/            # Crawled raw data
+vietnam-multi-agent/
+├── api.py                 # FastAPI backend entry
 ├── src/
-│   ├── nodes/            # Logic for Router, RAG, Logic, Direct nodes
-│   ├── data_processing/  # Answer extraction, formatting, models
-│   ├── templates/        # Jinja2 prompt templates (rag.j2, logic_solver.j2, etc.)
-│   ├── utils/            # Utilities (Checkpointing, Ingestion, LLM, Embeddings)
-│   ├── pipeline.py       # Core execution logic (read-only inference)
-│   └── graph.py          # LangGraph workflow definition
-├── scripts/
-│   └── ingest.py         # Build step script (run before Docker build)
-├── predict.py            # Deployment entry point
-├── main.py               # Development entry point
-└── pyproject.toml        # Dependencies
+│   ├── nodes/             # Agent implementations
+│   │   ├── router.py      # Question classifier
+│   │   ├── logic.py       # Math/Logic solver
+│   │   ├── rag.py         # Knowledge retrieval
+│   │   └── direct.py      # Direct answering
+│   ├── templates/         # Prompt templates (Jinja2)
+│   ├── utils/             # Utilities (LLM, Embeddings)
+│   └── graph.py           # LangGraph workflow
+├── frontend/
+│   ├── components/        # React components
+│   ├── services/          # API & Firebase services
+│   └── App.tsx            # Main application
+└── data/
+    └── qdrant_storage/    # Vector database
 ```
 
-## Input/Output Format
+## Role & PIN System
 
-### Input (JSON - for `main.py`)
+| Role | PIN | Permissions |
+|------|-----|-------------|
+| USER | - | Use with quota limit |
+| ADMIN | 311203 | Manage user quotas, view logs |
+| SUPERVISOR | 01012004 | Manage admins, unlimited access |
 
-```json
-[
-  {
-    "qid": "Q001",
-    "question": "Câu hỏi ở đây?",
-    "choices": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"],
-    "answer": "A"
-  }
-]
+## Environment Variables
+
+### Backend (.env)
+```env
+GROQ_API_KEY=your_groq_api_key
+USE_VNPT_API=False
 ```
 
-### Input (CSV - for `app.py`)
-Columns: `qid`, `question`, `choice_a`, `choice_b`, `choice_c`, `choice_d` (or a `choices` column).
-
-
-### Output (CSV)
-
-```csv
-qid,answer
-Q001,A
-Q002,B
+### Frontend (.env.local)
+```env
+VITE_API_URL=http://localhost:8000
+VITE_FIREBASE_API_KEY=your_firebase_api_key
+VITE_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=your_project_id
 ```
+
+## Deployment
+
+### Frontend (Firebase Hosting)
+```bash
+cd frontend
+npm run build
+firebase deploy --only hosting
+```
+
+### Backend (Render)
+1. Push code to GitHub
+2. Connect repo to Render
+3. Configure environment variables
+4. Deploy
+
+## License
+
+MIT License
+
+## Author
+
+**Ho Minh Quan** - [@quanho114](https://github.com/quanho114)
